@@ -1,0 +1,6 @@
+{
+  "name": "TVBox Desktop (Español)",
+  "description": "Cliente web minimalista en español para agregar fuentes de cine, series y TV en vivo compatibles con TVBox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
